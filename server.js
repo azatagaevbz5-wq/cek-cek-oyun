@@ -29,7 +29,7 @@ app.use(
   })
 );
 // otag salgysy: /o/ABCD
-app.get('/o/:code', (req, res) => res.sendFile('index.html', { root: path.join(__dirname, 'public') }));
+app.get('/o/:code', (req, res) => res.redirect('/?o=' + encodeURIComponent(req.params.code)));
 app.get('/healthz', (req, res) => res.send('ok'));
 
 function ack(cb, payload) {
