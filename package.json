@@ -1,0 +1,24 @@
+{
+  "name": "oyun-salony",
+  "version": "1.0.0",
+  "description": "Turkmen group games: Cek-cek tug of war",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/sim.js"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "@fontsource/manrope": "^5.3.0",
+    "puppeteer-core": "^26.0.0",
+    "socket.io-client": "^4.8.4"
+  }
+}
